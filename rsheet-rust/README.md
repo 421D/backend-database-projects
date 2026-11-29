@@ -1,6 +1,6 @@
 # RSheet
 
-A concurrent spreadsheet server in Rust. Several clients can set and read cells at the same time; when a cell changes, every cell that depends on it is recalculated in the background.
+A concurrent spreadsheet server in Rust, built to learn shared-state concurrency. Several clients can set and read cells at the same time; when a cell changes, every cell that depends on it is recalculated in the background.
 
 The [`rsheet_lib`](https://crates.io/crates/rsheet_lib) crate supplies the expression parser and the connection layer; the server, dependency tracking and concurrency model in `src/lib.rs` are my implementation.
 
